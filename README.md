@@ -4,6 +4,8 @@ A full-stack fintech transaction management and settlement reconciliation applic
 
 **[View Live Demo](https://fintech-transaction-hub-pi.vercel.app/)**
 
+> **Demo availability:** The backend API and PostgreSQL database are hosted on Render's free tier. These services are currently suspended due to free-tier limitations, transaction processing and settlement reconciliation are temporarily unavailable through the live demo. The Angular frontend remains accessible on Vercel.
+
 ## Overview
 
 Fintech Transaction Hub is a demonstration of a financial transaction processing system designed to manage internal transactions and reconcile them against external settlement records.
@@ -49,8 +51,8 @@ The application uses a modular full-stack architecture:
 | Component | Hosting Platform |
 |---|---|
 | Angular Frontend | Vercel |
-| Spring Boot Backend and Python | Render Web Service |
-| PostgreSQL Database | Render Managed PostgreSQL |
+| Spring Boot Backend and Python | Render Web Service | Suspended |
+| PostgreSQL Database | Render Managed PostgreSQL | Suspended  due to free-tier limitations |
 
 ## Reconciliation Results
 
@@ -89,3 +91,5 @@ The full-stack demonstration is implemented and deployed.
 - Python reconciliation engine integrated with the backend.
 - CSV-based settlement reconciliation supporting all four discrepancy outcomes.
 - 71 automated tests passing across the frontend, backend, and Python reconciliation module.
+
+Deployment Notice: The backend API and PostgreSQL database are hosted on Render's free tier. These services are currently suspended due to free-tier limitations, transaction processing and settlement reconciliation are temporarily unavailable through the live demo. The Angular frontend remains accessible on Vercel.
