@@ -4,8 +4,6 @@ A full-stack fintech transaction management and settlement reconciliation applic
 
 **[View Live Demo](https://fintech-transaction-hub-pi.vercel.app/)**
 
-> **Demo availability:** The backend API and PostgreSQL database are hosted on Render's free tier. These services are currently suspended due to free-tier limitations, transaction processing and settlement reconciliation are temporarily unavailable through the live demo. The Angular frontend remains accessible on Vercel.
-
 ## Overview
 
 Fintech Transaction Hub is a demonstration of a financial transaction processing system designed to manage internal transactions and reconcile them against external settlement records.
@@ -31,6 +29,7 @@ The application provides a central dashboard for creating and viewing transactio
 | Styling | Tailwind CSS 4 |
 | Backend | Java 27, Spring Boot 4 |
 | Database | PostgreSQL |
+| Database Migrations | Flyway |
 | Reconciliation Engine | Python |
 | Frontend Testing | Vitest |
 | Backend Testing | JUnit 5, Mockito |
@@ -51,8 +50,10 @@ The application uses a modular full-stack architecture:
 | Component | Hosting Platform |
 |---|---|
 | Angular Frontend | Vercel |
-| Spring Boot Backend and Python | Render Web Service | Suspended |
-| PostgreSQL Database | Render Managed PostgreSQL | Suspended  due to free-tier limitations |
+| Spring Boot Backend and Python | Render Web Service |
+| PostgreSQL Database | Supabase |
+
+The Spring Boot backend connects to the Supabase PostgreSQL database using environment-based configuration. Flyway automatically validates and applies pending database migrations during application startup.
 
 ## Reconciliation Results
 
@@ -87,9 +88,10 @@ The full-stack demonstration is implemented and deployed.
 
 - Angular frontend hosted on Vercel.
 - Spring Boot REST API hosted on Render.
-- PostgreSQL managed database hosted on Render.
+- Supabase PostgreSQL database connected to the production backend.
+- Flyway database migrations successfully executed against the production database.
 - Python reconciliation engine integrated with the backend.
 - CSV-based settlement reconciliation supporting all four discrepancy outcomes.
 - 71 automated tests passing across the frontend, backend, and Python reconciliation module.
 
-Deployment Notice: The backend API and PostgreSQL database are hosted on Render's free tier. These services are currently suspended due to free-tier limitations, transaction processing and settlement reconciliation are temporarily unavailable through the live demo. The Angular frontend remains accessible on Vercel.
+Live deployment: The frontend is accessible through Vercel, and the backend API is deployed on Render and connected to Supabase PostgreSQL.
