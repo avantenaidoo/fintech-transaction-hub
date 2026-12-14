@@ -74,6 +74,8 @@ It does not process real payments, connect to banking institutions, or perform f
 
 The public demonstration uses a shared database, meaning transactions created by visitors are visible to other visitors. Only fictional demonstration data should be used.
 
+The live demonstration is hosted on free-tier infrastructure and may occasionally be unavailable due to hosting limits or inactivity.
+
 ## Testing
 
 The project has **71 passing automated tests** across the frontend, backend, and Python reconciliation module.
